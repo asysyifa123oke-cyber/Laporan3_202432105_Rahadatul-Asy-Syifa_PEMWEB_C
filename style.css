@@ -1,0 +1,86 @@
+/* Rahadatul Asy-Syifa - 202432105 */
+
+:root{
+    --primary:#0f9d94;
+    --dark:#173f7a;
+    --white:#ffffff;
+    --bg:#eef2f5;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:var(--bg);
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:var(--primary);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:10px 50px;
+}
+
+.nav-container{
+    width:55%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.brand{
+    color:white;
+    font-size:12px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#cbd5e1;
+    font-size:12px;
+    transition:0.3s;
+}
+
+.active{
+    color:black;
+    font-weight:bold;
+}
+
+.container{
+    width:55%;
+    margin:40px auto;
+}
+
+.card{
+    background:white;
+    margin-bottom:15px;
+    padding:18px;
+    border-radius:8px;
+    box-shadow:0 1px 4px rgba(0,0,0,0.08);
+}
+
+@media(max-width:500px){
+
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
